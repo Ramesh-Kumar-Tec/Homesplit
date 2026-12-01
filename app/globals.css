@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --color-primary: #937aff;
+  --color-primary-light: #4d36d0;
+  --color-secondary: #ff5353;
+  --color-body: #03010e;
+  --color-surface: #0b0c17;
+  --color-border: #202128;
+  --color-text: #dad4de;
+  --color-text-muted: #817e84;
+  --color-text-light: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--color-body);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-body);
+  color: var(--color-text);
+  font-family: var(--font-primary), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-secondary), var(--font-primary), sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(147, 122, 255, 0.28);
+  color: #ffffff;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 256px;
+}
+
+.main-content {
+  width: min(100%, 1140px);
+}
+
+.soft-card {
+  border: 1px solid #202128;
+  background: #0b0c17;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+}
+
+.automark-glow {
+  background: radial-gradient(circle, rgba(147, 122, 255, 0.16) 0%, rgba(77, 54, 208, 0.06) 45%, transparent 72%);
+}
+
+@media (max-width: 767px) {
+  .mobile-nav {
+    padding-bottom: max(env(safe-area-inset-bottom), 10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
